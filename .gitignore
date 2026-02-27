@@ -1,0 +1,10 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.db
+chroma_data/
+.DS_Store
+nohup.out
+*.log
